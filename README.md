@@ -14,4 +14,4 @@ A responsive front-end e-commerce web store interface built with HTML5, CSS3, an
 - JavaScript (DOM Manipulation, Event Handling)
 
 ## Live Demo
-https://hoodies4u-shop.netlify.app
+https://arwaelsherif88.github.io/HOODIE4U-Store/
